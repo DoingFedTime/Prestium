@@ -16,7 +16,7 @@ All notable changes will be kept in this file.
 - LibreWolf to 108.0.2-1
 - i2pd to 2.45.1
 
-## [1.2.O] - 2023-01-06
+## [1.2.0] - 2023-01-06
 
 ### Added
 
